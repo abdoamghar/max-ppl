@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Max PPL">
+  <defs>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff3e3e"/>
+      <stop offset="100%" stop-color="#f39c12"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="#07070a"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="none" stroke="url(#accent)" stroke-width="8" opacity="0.35"/>
+  <g transform="translate(256 210)">
+    <rect x="-132" y="-18" width="36" height="36" rx="8" fill="url(#accent)"/>
+    <rect x="-96" y="-10" width="192" height="20" rx="10" fill="#f3f3f6"/>
+    <rect x="96" y="-18" width="36" height="36" rx="8" fill="url(#accent)"/>
+    <rect x="-132" y="18" width="28" height="52" rx="8" fill="#8b8b9e"/>
+    <rect x="104" y="18" width="28" height="52" rx="8" fill="#8b8b9e"/>
+  </g>
+  <text x="256" y="360" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="800" fill="#f3f3f6">PPL</text>
+</svg>
